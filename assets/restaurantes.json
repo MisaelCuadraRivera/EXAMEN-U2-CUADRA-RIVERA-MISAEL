@@ -1,0 +1,183 @@
+[
+  {
+    "nombre": "La Trattoria",
+    "tipo_cocina": "Italiana",
+    "direccion": "Calle Principal 123",
+    "horario": "12:00 - 22:00",
+    "descripcion": "Auténtica cocina italiana con ingredientes frescos.",
+    "imagen": "https://via.placeholder.com/150/FF69B4/FFFFFF?text=La+Trattoria",
+    "calificacion": 4.7
+  },
+  {
+    "nombre": "El Taquito",
+    "tipo_cocina": "Mexicana",
+    "direccion": "Avenida del Sol 456",
+    "horario": "11:00 - 23:00",
+    "descripcion": "Los mejores tacos de la ciudad.",
+    "imagen": "https://via.placeholder.com/150/FFD700/000000?text=El+Taquito",
+    "calificacion": 4.5
+  },
+  {
+    "nombre": "Sakura Sushi",
+    "tipo_cocina": "Japonesa",
+    "direccion": "Calle Luna 789",
+    "horario": "12:00 - 21:00",
+    "descripcion": "Sushi fresco y delicioso.",
+    "imagen": "https://via.placeholder.com/150/FF00FF/FFFFFF?text=Sakura+Sushi",
+    "calificacion": 4.8
+  },
+  {
+    "nombre": "The Burger Joint",
+    "tipo_cocina": "Americana",
+    "direccion": "Calle Estrella 101",
+    "horario": "10:00 - 20:00",
+    "descripcion": "Jugosas hamburguesas y papas fritas.",
+    "imagen": "https://via.placeholder.com/150/008000/FFFFFF?text=Burger+Joint",
+    "calificacion": 4.6
+  },
+  {
+    "nombre": "Pizza Planet",
+    "tipo_cocina": "Italiana",
+    "direccion": "Calle Marte 202",
+    "horario": "11:30 - 22:30",
+    "descripcion": "Pizza al horno de leña.",
+    "imagen": "https://via.placeholder.com/150/8A2BE2/FFFFFF?text=Pizza+Planet",
+    "calificacion": 4.4
+  },
+  {
+    "nombre": "Curry House",
+    "tipo_cocina": "India",
+    "direccion": "Calle Júpiter 303",
+    "horario": "12:00 - 21:30",
+    "descripcion": "Exóticos sabores de la India.",
+    "imagen": "https://via.placeholder.com/150/FF4500/FFFFFF?text=Curry+House",
+    "calificacion": 4.9
+  },
+  {
+    "nombre": "Le Petit Bistro",
+    "tipo_cocina": "Francesa",
+    "direccion": "Calle Venus 404",
+    "horario": "13:00 - 23:00",
+    "descripcion": "Clásica cocina francesa.",
+    "imagen": "https://via.placeholder.com/150/0000FF/FFFFFF?text=Le+Petit+Bistro",
+    "calificacion": 4.7
+  },
+  {
+    "nombre": "Taco Bell",
+    "tipo_cocina": "Mexicana",
+    "direccion": "Calle Mercurio 505",
+    "horario": "11:00 - 22:00",
+    "descripcion": "Tacos rápidos y sabrosos.",
+    "imagen": "https://via.placeholder.com/150/FFFF00/000000?text=Taco+Bell",
+    "calificacion": 4.3
+  },
+  {
+    "nombre": "Ramen Ichiban",
+    "tipo_cocina": "Japonesa",
+    "direccion": "Calle Saturno 606",
+    "horario": "12:00 - 20:30",
+    "descripcion": "El mejor ramen de la ciudad.",
+    "imagen": "https://via.placeholder.com/150/00FFFF/000000?text=Ramen+Ichiban",
+    "calificacion": 4.6
+  },
+  {
+    "nombre": "BBQ Grill",
+    "tipo_cocina": "Americana",
+    "direccion": "Calle Urano 707",
+    "horario": "11:30 - 21:00",
+    "descripcion": "Costillas a la barbacoa.",
+    "imagen": "https://via.placeholder.com/150/DC143C/FFFFFF?text=BBQ+Grill",
+    "calificacion": 4.5
+  },
+  {
+    "nombre": "Pasta Paradise",
+    "tipo_cocina": "Italiana",
+    "direccion": "Calle Neptuno 808",
+    "horario": "12:00 - 22:00",
+    "descripcion": "Una amplia variedad de pastas.",
+    "imagen": "https://via.placeholder.com/150/9400D3/FFFFFF?text=Pasta+Paradise",
+    "calificacion": 4.4
+  },
+  {
+    "nombre": "Chilli's",
+    "tipo_cocina": "Mexicana",
+    "direccion": "Calle Plutón 909",
+    "horario": "11:00 - 23:00",
+    "descripcion": "Comida Tex-Mex.",
+    "imagen": "https://via.placeholder.com/150/FF8C00/000000?text=Chilli's",
+    "calificacion": 4.2
+  },
+  {
+    "nombre": "Sushi Express",
+    "tipo_cocina": "Japonesa",
+    "direccion": "Calle Alfa 1001",
+    "horario": "12:00 - 21:00",
+    "descripcion": "Sushi rápido y asequible.",
+    "imagen": "https://via.placeholder.com/150/DA70D6/000000?text=Sushi+Express",
+    "calificacion": 4.0
+  },
+  {
+    "nombre": "Steak House",
+    "tipo_cocina": "Americana",
+    "direccion": "Calle Beta 1111",
+    "horario": "17:00 - 23:00",
+    "descripcion": "Los mejores cortes de carne.",
+    "imagen": "https://via.placeholder.com/150/A0522D/FFFFFF?text=Steak+House",
+    "calificacion": 4.9
+  },
+  {
+    "nombre": "Indian Spice",
+    "tipo_cocina": "India",
+    "direccion": "Calle Gamma 1212",
+    "horario": "12:00 - 22:00",
+    "descripcion": "Auténtica comida india.",
+    "imagen": "https://via.placeholder.com/150/FF0000/FFFFFF?text=Indian+Spice",
+    "calificacion": 4.7
+  },
+  {
+    "nombre": "Bella Italia",
+    "tipo_cocina": "Italiana",
+    "direccion": "Calle Delta 1313",
+    "horario": "12:00 - 23:00",
+    "descripcion": "Comida italiana clásica.",
+    "imagen": "https://via.placeholder.com/150/00008B/FFFFFF?text=Bella+Italia",
+    "calificacion": 4.6
+  },
+  {
+    "nombre": "Tacos El Rey",
+    "tipo_cocina": "Mexicana",
+    "direccion": "Calle Epsilon 1414",
+    "horario": "11:00 - 22:00",
+    "descripcion": "Tacos al pastor.",
+    "imagen": "https://via.placeholder.com/150/2E8B57/FFFFFF?text=Tacos+El+Rey",
+    "calificacion": 4.4
+  },
+  {
+    "nombre": "Sushi Master",
+    "tipo_cocina": "Japonesa",
+    "direccion": "Calle Zeta 1515",
+    "horario": "12:00 - 21:00",
+    "descripcion": "Sushi de alta calidad.",
+    "imagen": "https://via.placeholder.com/150/800080/FFFFFF?text=Sushi+Master",
+    "calificacion": 4.8
+  },
+  {
+    "nombre": "Burger King",
+    "tipo_cocina": "Americana",
+    "direccion": "Calle Eta 1616",
+    "horario": "10:00 - 22:00",
+    "descripcion": "Hamburguesas a la parrilla.",
+    "imagen": "https://via.placeholder.com/150/FFDAB9/000000?text=Burger+King",
+    "calificacion": 4.2
+  },
+  {
+    "nombre": "Pizza Hut",
+    "tipo_cocina": "Italiana",
+    "direccion": "Calle Theta 1717",
+    "horario": "11:30 - 23:30",
+    "descripcion": "Pizza con variedad de ingredientes.",
+    "imagen": "https://via.placeholder.com/150/FA8072/FFFFFF?text=Pizza+Hut",
+    "calificacion": 4.3
+  }
+]
+
